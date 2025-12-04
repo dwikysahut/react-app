@@ -27,7 +27,7 @@ function App() {
 
   return (
     <div style={{ padding: 20, maxWidth: 500, margin: "auto" }}>
-      <h1>PWA To-Do</h1>
+      <h1>PWA</h1>
       <input
         value={task}
         onChange={(e) => setTask(e.target.value)}
